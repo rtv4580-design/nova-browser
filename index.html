@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="description" content="NOVA - Your personal web environment">
+  <title>NOVA | Personal Web Environment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="./" class="logo">NO<span>V</span>A</a>
+
+  <div class="top-info">
+    <span id="date"></span>
+    <span id="clock"></span>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">YOUR PERSONAL WEB ENVIRONMENT</div>
+    <h1>NOVA</h1>
+    <p>Explore. Discover. Create.</p>
+
+    <form id="searchForm" class="search-box">
+      <span class="search-icon">⌕</span>
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Search the web or enter a website..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit">SEARCH ↗</button>
+    </form>
+
+    <div class="search-hint">
+      Search powered by DuckDuckGo
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>QUICK ACCESS</h2>
+      <span>01 — 06</span>
+    </div>
+
+    <div class="shortcuts">
+
+      <a href="https://www.wikipedia.org/"
+         class="shortcut" target="_blank" rel="noopener">
+        <div class="shortcut-icon">◈</div>
+        <span>Wikipedia</span>
+      </a>
+
+      <a href="https://www.youtube.com/"
+         class="shortcut" target="_blank" rel="noopener">
+        <div class="shortcut-icon">▷</div>
+        <span>YouTube</span>
+      </a>
+
+      <a href="https://github.com/"
+         class="shortcut" target="_blank" rel="noopener">
+        <div class="shortcut-icon">⌘</div>
+        <span>GitHub</span>
+      </a>
+
+      <a href="https://www.reddit.com/"
+         class="shortcut" target="_blank" rel="noopener">
+        <div class="shortcut-icon">◎</div>
+        <span>Reddit</span>
+      </a>
+
+      <a href="https://developer.mozilla.org/"
+         class="shortcut" target="_blank" rel="noopener">
+        <div class="shortcut-icon">⌬</div>
+        <span>MDN</span>
+      </a>
+
+      <a href="https://www.khanacademy.org/"
+         class="shortcut" target="_blank" rel="noopener">
+        <div class="shortcut-icon">∑</div>
+        <span>Khan Academy</span>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>BOOKMARKS</h2>
+      <button id="addBookmark" class="text-button">
+        + ADD NEW
+      </button>
+    </div>
+
+    <div id="bookmarkList" class="bookmark-list"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>PERSONAL NOTES</h2>
+      <span>LOCAL STORAGE</span>
+    </div>
+
+    <textarea id="notes"
+      class="notes"
+      placeholder="Write down your ideas, reminders, or discoveries..."></textarea>
+
+    <div class="note-status" id="noteStatus">
+      Notes are saved automatically on this device.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  NOVA SYSTEMS · PERSONAL WEB PROJECT · V0.1
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
